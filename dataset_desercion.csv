@@ -1,0 +1,501 @@
+Edad,Genero,Origen,Promedio_Colegio,Examen_Admision,Notas_Semestre1,Nivel_Socioeconomico,Beca,Prestamo,Dropout
+22.0,Femenino,Cartagena,3.59,388,3.7,Medio,1,0,0
+19.0,Femenino,Barranquilla,4.82,100,3.14,Medio,0,1,0
+28.0,Femenino,Santa Marta,3.4,246,2.16,Medio,0,0,0
+26.0,Masculino,Barranquilla,3.52,386,2.84,Bajo,0,0,0
+23.0,Femenino,Barranquilla,4.39,241,3.93,Bajo,0,0,0
+28.0,Femenino,Otro,3.8,152,3.17,Alto,0,0,0
+20.0,Femenino,Cartagena,3.61,168,3.38,Medio,0,1,0
+22.0,Masculino,Barranquilla,3.72,189,3.24,Bajo,1,0,1
+25.0,Femenino,Barranquilla,3.63,319,2.4,Medio,0,1,0
+18.0,Masculino,Otro,2.93,291,2.57,Bajo,0,0,1
+22.0,Femenino,Otro,2.83,162,3.24,Bajo,0,1,1
+26.0,Masculino,Cartagena,4.44,172,3.57,Bajo,0,0,0
+26.0,Masculino,Otro,3.59,260,3.77,Medio,0,0,0
+23.0,Femenino,Santa Marta,3.55,268,2.4,Medio,0,0,0
+20.0,Masculino,Otro,3.45,188,3.3,Bajo,0,0,0
+19.0,Femenino,Santa Marta,3.89,275,3.83,Alto,1,0,0
+23.0,Femenino,Cartagena,4.77,368,2.31,Bajo,0,1,0
+23.0,Femenino,Cartagena,3.76,172,4.04,Bajo,0,1,1
+18.0,Masculino,Cartagena,3.21,344,4.15,Bajo,0,0,1
+21.0,Masculino,Cartagena,3.43,176,4.84,Bajo,0,0,0
+20.0,Femenino,Cartagena,4.04,258,3.16,Bajo,0,0,1
+17.0,Femenino,Santa Marta,3.21,197,3.17,Medio,0,0,0
+23.0,Masculino,Santa Marta,3.93,201,3.58,Medio,0,1,0
+27.0,Femenino,Cartagena,2.34,231,3.56,Medio,0,1,1
+29.0,Femenino,Otro,3.39,201,3.79,Bajo,0,0,1
+21.0,Femenino,Barranquilla,3.81,118,3.55,Bajo,0,0,0
+17.0,Masculino,Cartagena,4.14,181,2.93,Bajo,0,0,1
+27.0,Masculino,Otro,3.09,378,3.86,Bajo,0,1,0
+20.0,Masculino,Barranquilla,2.75,228,2.25,Medio,0,0,1
+16.0,Femenino,Cartagena,3.37,188,3.0,Bajo,1,1,0
+27.0,Femenino,Cartagena,2.94,312,4.09,Medio,0,1,0
+25.0,Femenino,Santa Marta,3.43,242,2.12,Alto,1,0,0
+21.0,Masculino,Barranquilla,3.5,164,2.53,Bajo,0,1,1
+,Femenino,Barranquilla,2.84,175,3.47,Medio,0,0,1
+27.0,Femenino,Otro,3.9,298,3.28,Medio,0,1,0
+24.0,Femenino,Santa Marta,3.42,242,2.39,Medio,0,0,0
+16.0,Femenino,Santa Marta,4.04,192,2.71,Medio,0,0,1
+26.0,Masculino,Santa Marta,2.58,323,2.17,Bajo,1,1,1
+26.0,Masculino,Santa Marta,2.99,390,3.69,Bajo,0,1,1
+25.0,Femenino,Barranquilla,3.76,201,2.82,Bajo,1,1,1
+27.0,Masculino,Barranquilla,3.1,366,4.25,Bajo,0,0,0
+27.0,Masculino,Cartagena,3.42,209,3.06,Medio,1,1,0
+29.0,Femenino,Cartagena,3.5,364,2.85,Bajo,0,0,1
+29.0,Femenino,Santa Marta,3.58,102,2.78,Alto,1,1,0
+29.0,Masculino,Santa Marta,3.16,184,2.83,Medio,0,0,1
+18.0,Femenino,Santa Marta,3.57,381,3.08,Bajo,0,1,1
+27.0,Masculino,Cartagena,3.11,216,4.76,Bajo,0,1,1
+22.0,Femenino,Otro,3.84,320,2.76,Alto,1,1,0
+19.0,Masculino,Otro,3.44,253,2.79,Medio,0,0,1
+24.0,Femenino,Cartagena,3.58,252,,Medio,1,0,0
+18.0,Masculino,Cartagena,4.78,111,3.76,Bajo,0,1,0
+20.0,Masculino,Cartagena,2.95,232,2.01,Bajo,1,0,1
+18.0,Masculino,Cartagena,4.19,392,3.32,Bajo,1,1,0
+60.0,Femenino,Cartagena,2.17,399,2.43,Bajo,1,0,1
+20.0,Masculino,Cartagena,2.46,327,3.39,Medio,0,0,0
+24.0,Masculino,Santa Marta,2.88,370,2.65,Medio,0,1,1
+22.0,Femenino,Santa Marta,2.91,142,1.39,Medio,1,1,1
+17.0,Femenino,Santa Marta,3.6,120,3.26,Alto,0,0,0
+19.0,Masculino,Santa Marta,3.64,206,3.25,Medio,0,0,0
+24.0,Masculino,Cartagena,3.37,216,2.59,Bajo,0,0,1
+27.0,Femenino,Otro,3.43,223,2.55,Bajo,1,1,1
+29.0,Femenino,Barranquilla,3.76,380,2.08,Alto,0,0,0
+17.0,Femenino,Cartagena,3.92,391,3.54,Bajo,0,1,0
+25.0,Femenino,Barranquilla,2.84,302,3.62,Alto,1,1,1
+24.0,Femenino,Otro,3.32,150,2.38,Medio,0,0,0
+25.0,Masculino,Santa Marta,3.47,370,2.62,Bajo,1,1,1
+20.0,Femenino,Otro,3.74,376,2.96,Medio,0,0,1
+17.0,Masculino,Cartagena,3.11,240,4.59,Alto,0,0,0
+19.0,Masculino,Santa Marta,3.46,374,3.38,Medio,0,1,0
+27.0,Masculino,Cartagena,3.51,389,2.34,Alto,0,0,0
+27.0,Femenino,Santa Marta,3.15,151,3.21,Alto,1,0,0
+22.0,Masculino,Barranquilla,3.14,126,2.04,Bajo,0,0,1
+27.0,Masculino,Barranquilla,3.55,256,3.5,Bajo,0,0,0
+28.0,Femenino,Barranquilla,3.43,338,4.17,Alto,0,0,1
+23.0,Masculino,Otro,3.75,255,4.18,Medio,0,1,1
+18.0,Masculino,Cartagena,2.97,390,3.51,Bajo,0,1,1
+29.0,Femenino,Otro,3.32,235,2.59,Bajo,0,1,0
+16.0,Masculino,Barranquilla,3.39,243,2.09,Medio,0,0,1
+19.0,Masculino,Cartagena,3.91,205,2.02,Alto,1,0,1
+17.0,Masculino,Barranquilla,3.03,257,1.04,Medio,0,0,0
+23.0,Femenino,Otro,3.62,245,3.49,Medio,0,0,0
+19.0,Femenino,Otro,3.63,101,2.93,Bajo,0,0,0
+17.0,Femenino,Otro,4.32,176,10.0,Bajo,1,0,0
+29.0,Masculino,Barranquilla,3.0,231,4.0,Alto,0,0,0
+,Masculino,Cartagena,3.17,189,3.07,Bajo,0,0,1
+21.0,Femenino,Cartagena,3.03,362,,Bajo,0,1,0
+25.0,Masculino,Barranquilla,2.67,207,2.67,Bajo,1,1,1
+19.0,Masculino,Cartagena,4.38,173,2.76,Medio,0,1,1
+21.0,Femenino,Barranquilla,2.88,138,3.51,Alto,1,1,1
+28.0,Femenino,Cartagena,3.09,258,2.88,Bajo,0,1,1
+17.0,Masculino,Santa Marta,4.16,170,2.78,Bajo,0,0,1
+25.0,Masculino,Santa Marta,2.62,340,2.99,Medio,1,0,1
+27.0,Masculino,Otro,3.88,397,3.62,Alto,0,1,0
+17.0,Femenino,Santa Marta,2.79,135,2.52,Bajo,1,1,0
+25.0,Femenino,Santa Marta,4.12,183,2.95,Bajo,1,1,0
+29.0,Femenino,Santa Marta,2.42,362,3.17,Bajo,1,1,0
+19.0,Femenino,Barranquilla,2.62,271,3.81,Alto,0,0,0
+29.0,Masculino,Santa Marta,3.23,272,2.83,Bajo,1,1,1
+23.0,Femenino,Santa Marta,3.99,146,2.5,Bajo,0,1,1
+29.0,Femenino,Otro,3.48,240,2.66,Medio,1,0,0
+22.0,Femenino,Santa Marta,3.33,217,3.74,Medio,0,1,0
+27.0,Femenino,Santa Marta,4.17,376,4.42,Bajo,1,0,0
+24.0,Femenino,Cartagena,4.58,313,2.08,Alto,0,1,1
+29.0,Masculino,Otro,3.84,319,2.23,Bajo,0,1,1
+23.0,Masculino,Otro,3.19,125,2.88,Medio,0,0,0
+20.0,Femenino,Otro,3.29,108,3.08,Bajo,1,1,1
+28.0,Masculino,Otro,2.86,370,3.55,Medio,0,0,0
+17.0,Femenino,Otro,3.55,109,2.38,Bajo,0,1,1
+20.0,Femenino,Otro,2.69,220,2.26,Alto,1,0,0
+23.0,Masculino,Barranquilla,3.78,224,3.1,Medio,0,1,1
+25.0,Masculino,Santa Marta,4.5,269,2.82,Medio,0,0,1
+24.0,Femenino,Otro,3.86,171,3.65,Medio,0,1,0
+27.0,Femenino,Santa Marta,3.27,251,3.34,Medio,0,0,0
+27.0,Femenino,Santa Marta,3.76,307,3.39,Bajo,0,1,0
+27.0,Masculino,Barranquilla,4.31,148,2.93,Bajo,0,1,0
+28.0,Femenino,Otro,4.29,253,4.65,Alto,0,1,0
+24.0,Femenino,Cartagena,3.0,392,2.41,Bajo,0,1,1
+28.0,Femenino,Barranquilla,3.76,167,3.43,Medio,1,1,0
+28.0,Masculino,Cartagena,3.42,149,2.11,Alto,0,0,0
+16.0,Femenino,Santa Marta,3.9,251,2.25,Bajo,0,0,1
+24.0,Femenino,Santa Marta,3.69,118,2.57,Medio,1,0,1
+22.0,Masculino,Barranquilla,2.32,199,4.14,Bajo,0,1,1
+24.0,Femenino,Barranquilla,3.33,159,3.18,Medio,0,1,0
+23.0,Femenino,Cartagena,3.6,266,10.0,Bajo,1,0,1
+16.0,Masculino,Otro,2.78,301,3.26,Bajo,1,1,0
+27.0,Femenino,Cartagena,3.79,245,3.02,Medio,1,1,0
+23.0,Masculino,Barranquilla,2.74,263,2.66,Medio,1,1,0
+23.0,Masculino,Cartagena,3.1,341,2.02,Medio,1,0,0
+26.0,Femenino,Barranquilla,4.17,168,4.01,Medio,0,0,0
+18.0,Femenino,Cartagena,3.06,274,3.15,Bajo,1,0,0
+16.0,Femenino,Barranquilla,3.79,148,4.52,Medio,0,1,0
+23.0,Femenino,Barranquilla,2.62,207,3.66,Bajo,1,0,0
+18.0,Masculino,Barranquilla,4.54,325,,Alto,0,0,0
+18.0,Femenino,Otro,3.35,260,2.7,Medio,0,1,1
+16.0,Masculino,Cartagena,3.55,218,2.23,Medio,0,1,1
+26.0,Femenino,Cartagena,3.59,248,2.85,Alto,1,1,1
+20.0,Femenino,Cartagena,3.8,249,2.21,Bajo,0,0,1
+25.0,Femenino,Barranquilla,2.74,392,3.46,Medio,1,0,0
+22.0,Masculino,Cartagena,3.5,242,4.14,Bajo,1,1,1
+25.0,Femenino,Cartagena,3.17,259,2.82,Alto,0,0,1
+24.0,Femenino,Barranquilla,2.66,110,3.66,Bajo,1,0,0
+27.0,Femenino,Santa Marta,3.99,237,2.52,Medio,1,0,0
+,Femenino,Barranquilla,3.32,177,2.79,Alto,0,0,0
+24.0,Masculino,Cartagena,3.62,176,2.43,Bajo,0,0,1
+23.0,Femenino,Barranquilla,3.59,353,1.51,Bajo,0,0,1
+27.0,Masculino,Santa Marta,3.33,357,2.97,Medio,0,0,0
+,Masculino,Barranquilla,4.49,390,3.09,Bajo,0,0,0
+16.0,Masculino,Cartagena,3.48,362,3.75,Bajo,1,1,0
+22.0,Masculino,Santa Marta,,184,3.56,Bajo,0,0,0
+22.0,Masculino,Otro,3.3,245,3.57,Bajo,1,1,1
+29.0,Masculino,Cartagena,3.75,141,2.32,Alto,0,0,0
+23.0,Femenino,Santa Marta,3.77,224,3.32,Medio,0,0,0
+20.0,Masculino,Santa Marta,2.96,266,,Bajo,1,1,0
+18.0,Masculino,Otro,3.96,340,3.27,Bajo,1,0,0
+27.0,Masculino,Barranquilla,2.62,379,4.28,Bajo,0,0,0
+23.0,Femenino,Barranquilla,4.07,287,4.41,Bajo,0,0,0
+21.0,Femenino,Cartagena,2.84,118,2.81,Bajo,0,1,1
+26.0,Masculino,Otro,3.39,167,2.51,Bajo,0,0,1
+18.0,Femenino,Barranquilla,4.03,317,2.47,Bajo,0,0,0
+16.0,Masculino,Otro,3.56,201,1.94,Medio,0,1,0
+18.0,Masculino,Barranquilla,3.91,141,2.64,Bajo,0,0,0
+20.0,Femenino,Santa Marta,3.81,387,3.85,Medio,1,0,0
+29.0,Masculino,Barranquilla,4.14,266,1.46,Medio,0,0,0
+18.0,Femenino,Otro,4.03,208,2.27,Medio,0,1,1
+16.0,Femenino,Santa Marta,3.27,135,2.91,Medio,0,0,0
+20.0,Masculino,Santa Marta,3.82,331,2.39,Medio,1,0,0
+25.0,Masculino,Santa Marta,2.74,328,2.63,Alto,1,0,1
+22.0,Femenino,Otro,3.47,263,2.64,Medio,0,1,1
+29.0,Masculino,Cartagena,3.91,172,2.82,Medio,1,0,0
+22.0,Masculino,Cartagena,3.57,235,2.49,Medio,0,1,0
+26.0,Masculino,Cartagena,3.72,169,2.43,Medio,0,0,1
+24.0,Femenino,Otro,3.39,295,3.65,Bajo,0,1,0
+25.0,Femenino,Santa Marta,4.06,368,3.73,Bajo,0,1,1
+25.0,Masculino,Cartagena,3.46,148,2.03,Bajo,1,0,1
+27.0,Femenino,Otro,3.27,229,1.07,Alto,1,0,1
+28.0,Femenino,Cartagena,3.94,104,3.74,Medio,0,0,0
+18.0,Femenino,Barranquilla,2.8,126,2.14,Alto,0,0,0
+22.0,Femenino,Cartagena,3.75,259,3.15,Medio,0,1,0
+16.0,Femenino,Cartagena,2.98,248,1.9,Bajo,0,0,1
+19.0,Masculino,Santa Marta,4.14,363,3.91,Bajo,0,0,1
+28.0,Masculino,Otro,3.37,329,4.78,Medio,0,0,0
+19.0,Masculino,Santa Marta,3.57,299,3.13,Medio,0,1,1
+,Femenino,Santa Marta,3.71,149,2.93,Alto,0,0,1
+20.0,Femenino,Santa Marta,2.54,166,2.77,Bajo,0,0,1
+22.0,Masculino,Santa Marta,3.17,399,3.55,Medio,0,0,0
+22.0,Femenino,Santa Marta,4.02,157,3.4,Medio,1,1,0
+28.0,Masculino,Cartagena,3.93,358,3.7,Medio,0,1,0
+26.0,Masculino,Santa Marta,3.64,229,2.56,Medio,1,0,1
+28.0,Masculino,Santa Marta,2.83,314,3.24,Medio,0,0,1
+19.0,Femenino,Otro,3.79,271,2.62,Bajo,1,0,0
+28.0,Femenino,Barranquilla,3.86,357,2.26,Medio,1,0,1
+22.0,Masculino,Cartagena,3.52,201,2.97,Medio,0,1,0
+26.0,Masculino,Cartagena,4.11,308,2.35,Alto,0,1,0
+18.0,Masculino,Cartagena,3.16,390,3.82,Medio,1,0,0
+21.0,Masculino,Santa Marta,3.25,385,2.4,Bajo,0,1,1
+27.0,Femenino,Santa Marta,2.26,215,3.25,Bajo,0,0,0
+17.0,Femenino,Santa Marta,3.96,363,2.58,Alto,0,1,0
+25.0,Masculino,Otro,3.66,249,3.19,Medio,0,1,1
+28.0,Masculino,Barranquilla,2.66,399,2.63,Alto,0,0,1
+29.0,Femenino,Santa Marta,2.62,135,2.12,Bajo,1,1,1
+24.0,Femenino,Barranquilla,3.06,386,3.34,Medio,0,0,0
+20.0,Masculino,Otro,3.9,307,2.84,Medio,0,0,1
+60.0,Masculino,Cartagena,3.35,205,3.2,Alto,1,0,0
+27.0,Masculino,Santa Marta,3.1,257,2.7,Bajo,0,0,1
+27.0,Femenino,Barranquilla,3.0,220,2.07,Medio,1,1,1
+27.0,Femenino,Barranquilla,2.97,154,3.76,Medio,0,1,0
+27.0,Femenino,Santa Marta,2.53,111,3.52,Bajo,0,1,1
+19.0,Masculino,Cartagena,2.9,244,2.6,Medio,1,1,1
+29.0,Masculino,Cartagena,2.96,235,3.05,Medio,0,1,0
+29.0,Femenino,Cartagena,,102,3.73,Alto,1,0,0
+26.0,Femenino,Otro,3.42,243,2.68,Bajo,1,0,1
+25.0,Masculino,Barranquilla,3.09,129,2.79,Bajo,1,0,1
+22.0,Femenino,Barranquilla,4.65,336,3.17,Bajo,0,1,0
+27.0,Femenino,Barranquilla,3.17,378,2.68,Bajo,1,1,0
+,Masculino,Otro,4.08,214,3.6,Bajo,0,0,1
+22.0,Femenino,Barranquilla,4.31,203,2.88,Medio,0,1,1
+29.0,Masculino,Otro,2.72,217,2.45,Bajo,1,1,1
+16.0,Masculino,Cartagena,3.54,104,3.43,Alto,0,0,0
+16.0,Masculino,Santa Marta,,347,2.2,Alto,1,0,0
+24.0,Masculino,Barranquilla,3.2,220,4.41,Medio,1,0,0
+26.0,Masculino,Barranquilla,3.78,385,4.11,Alto,1,0,0
+29.0,Masculino,Cartagena,3.19,248,3.36,Medio,0,0,0
+24.0,Masculino,Santa Marta,3.25,183,3.3,Medio,1,0,0
+19.0,Femenino,Otro,3.42,330,3.27,Bajo,0,0,0
+28.0,Masculino,Santa Marta,3.31,387,2.66,Bajo,1,0,1
+24.0,Masculino,Cartagena,2.91,260,3.21,Medio,0,1,0
+18.0,Femenino,Cartagena,3.9,371,2.35,Alto,0,0,1
+22.0,Femenino,Santa Marta,4.02,137,3.35,Bajo,0,1,0
+21.0,Femenino,Otro,3.67,325,3.61,Alto,0,0,0
+23.0,Masculino,Otro,3.31,241,2.74,Medio,0,0,0
+26.0,Femenino,Barranquilla,3.15,391,2.58,Bajo,1,1,1
+24.0,Masculino,Otro,3.15,250,2.15,Alto,0,0,0
+29.0,Masculino,Santa Marta,4.68,213,4.02,Medio,0,0,0
+20.0,Masculino,Cartagena,3.97,336,2.64,Bajo,0,1,1
+,Masculino,Barranquilla,3.08,165,,Medio,0,0,0
+18.0,Femenino,Barranquilla,3.58,357,3.21,Bajo,0,0,1
+25.0,Femenino,Cartagena,3.32,348,3.2,Medio,0,0,0
+27.0,Masculino,Otro,3.79,279,3.52,Bajo,0,0,1
+23.0,Masculino,Cartagena,3.77,289,2.73,Bajo,0,0,0
+26.0,Masculino,Otro,4.04,253,2.2,Alto,0,0,0
+21.0,Femenino,Cartagena,3.07,295,2.08,Medio,0,1,0
+23.0,Masculino,Santa Marta,3.55,361,2.59,Bajo,0,1,1
+24.0,Masculino,Otro,2.63,242,2.33,Bajo,1,1,1
+19.0,Femenino,Santa Marta,2.87,200,2.79,Alto,1,1,0
+16.0,Femenino,Barranquilla,3.94,343,3.92,Bajo,0,1,0
+29.0,Masculino,Cartagena,3.02,111,2.74,Bajo,1,0,0
+16.0,Femenino,Barranquilla,3.08,338,2.74,Bajo,0,1,1
+25.0,Femenino,Barranquilla,3.5,148,2.99,Bajo,0,1,1
+19.0,Masculino,Barranquilla,3.85,141,,Medio,1,1,0
+27.0,Femenino,Barranquilla,2.97,265,2.95,Medio,0,0,0
+29.0,Masculino,Cartagena,,181,3.38,Bajo,1,0,1
+22.0,Femenino,Barranquilla,,390,3.62,Medio,0,0,0
+17.0,Masculino,Cartagena,4.1,257,3.7,Bajo,0,1,1
+18.0,Masculino,Cartagena,3.67,315,4.44,Alto,0,0,0
+16.0,Masculino,Santa Marta,4.16,257,3.4,Alto,1,1,0
+20.0,Femenino,Otro,2.93,233,4.56,Bajo,0,0,1
+16.0,Masculino,Otro,2.68,166,2.46,Alto,1,0,1
+23.0,Femenino,Cartagena,3.73,106,4.46,Medio,0,0,0
+16.0,Masculino,Santa Marta,3.62,113,2.73,Bajo,0,0,0
+26.0,Masculino,Cartagena,3.65,172,2.8,Bajo,0,0,0
+16.0,Femenino,Cartagena,3.97,262,,Bajo,0,0,0
+17.0,Masculino,Cartagena,3.71,165,2.85,Medio,1,1,0
+17.0,Masculino,Santa Marta,3.7,229,3.06,Alto,0,0,0
+27.0,Femenino,Otro,3.86,305,2.59,Medio,1,0,0
+21.0,Masculino,Santa Marta,3.75,375,3.58,Alto,1,1,0
+22.0,Masculino,Barranquilla,3.93,355,2.61,Medio,0,1,0
+20.0,Masculino,Santa Marta,4.0,365,3.46,Medio,0,1,0
+16.0,Masculino,Santa Marta,4.27,124,4.07,Medio,0,0,1
+16.0,Femenino,Santa Marta,3.18,380,2.75,Bajo,0,1,1
+18.0,Femenino,Santa Marta,3.74,352,3.56,Medio,0,1,0
+29.0,Masculino,Otro,3.31,388,3.39,Medio,0,0,1
+17.0,Femenino,Barranquilla,3.08,263,4.58,Bajo,0,0,0
+20.0,Masculino,Otro,3.16,194,2.65,Medio,0,0,0
+27.0,Femenino,Otro,3.75,369,3.56,Bajo,0,0,0
+25.0,Masculino,Santa Marta,3.71,209,1.86,Medio,0,1,1
+21.0,Masculino,Cartagena,3.7,337,2.65,Medio,0,0,0
+22.0,Masculino,Cartagena,3.39,124,3.25,Bajo,1,1,1
+19.0,Masculino,Otro,3.5,240,3.98,Bajo,0,0,0
+22.0,Masculino,Otro,3.91,216,2.14,Bajo,0,0,0
+26.0,Masculino,Santa Marta,2.76,124,3.55,Alto,1,0,0
+23.0,Femenino,Otro,3.51,178,2.96,Bajo,0,0,1
+26.0,Masculino,Santa Marta,3.54,167,1.93,Alto,0,1,1
+16.0,Femenino,Cartagena,,272,3.13,Bajo,0,1,1
+21.0,Masculino,Cartagena,2.82,111,10.0,Alto,0,0,0
+23.0,Femenino,Barranquilla,4.25,387,2.22,Alto,0,0,0
+20.0,Femenino,Cartagena,3.61,227,2.92,Bajo,0,0,1
+19.0,Femenino,Otro,3.63,195,2.31,Medio,0,1,0
+17.0,Masculino,Cartagena,3.3,191,2.67,Bajo,0,0,1
+21.0,Masculino,Santa Marta,3.77,240,4.0,Medio,1,0,0
+21.0,Femenino,Cartagena,3.52,130,2.81,Bajo,1,1,1
+26.0,Masculino,Barranquilla,4.1,119,3.98,Bajo,0,1,0
+16.0,Femenino,Cartagena,2.78,245,3.78,Bajo,1,0,0
+24.0,Masculino,Santa Marta,3.59,259,2.75,Bajo,0,0,1
+27.0,Femenino,Santa Marta,3.7,142,2.65,Bajo,0,1,1
+26.0,Femenino,Otro,3.41,353,2.37,Medio,1,1,1
+21.0,Masculino,Cartagena,3.3,229,2.35,Alto,0,0,0
+28.0,Femenino,Santa Marta,3.32,159,3.25,Bajo,0,1,0
+18.0,Masculino,Barranquilla,3.59,250,2.99,Medio,0,1,1
+19.0,Femenino,Otro,2.6,386,2.56,Bajo,0,0,1
+27.0,Femenino,Barranquilla,3.98,104,1.92,Medio,1,0,1
+26.0,Masculino,Cartagena,3.26,365,3.07,Alto,1,0,0
+19.0,Masculino,Cartagena,3.56,229,2.67,Alto,1,1,1
+18.0,Masculino,Cartagena,3.68,366,2.86,Alto,1,0,0
+25.0,Femenino,Otro,3.24,277,3.21,Bajo,0,1,0
+18.0,Masculino,Santa Marta,3.43,352,1.25,Medio,0,1,0
+18.0,Femenino,Otro,2.48,155,1.93,Medio,0,0,1
+19.0,Femenino,Barranquilla,3.87,182,4.61,Bajo,0,1,1
+22.0,Masculino,Otro,4.04,198,2.65,Alto,0,1,1
+19.0,Masculino,Barranquilla,2.65,248,1.24,Bajo,1,0,1
+24.0,Femenino,Otro,3.3,255,1.99,Medio,0,0,0
+16.0,Femenino,Santa Marta,2.89,289,4.74,Bajo,0,0,1
+23.0,Masculino,Barranquilla,3.41,362,2.51,Bajo,0,1,1
+22.0,Masculino,Cartagena,3.82,179,3.81,Medio,0,1,0
+17.0,Masculino,Cartagena,3.99,351,3.08,Medio,1,0,0
+23.0,Masculino,Otro,4.06,196,2.66,Bajo,0,1,1
+16.0,Masculino,Cartagena,4.16,359,3.54,Bajo,0,0,0
+26.0,Femenino,Barranquilla,3.39,359,1.33,Medio,1,0,0
+27.0,Femenino,Cartagena,2.93,202,1.99,Bajo,0,0,1
+24.0,Femenino,Santa Marta,3.44,139,2.66,Bajo,0,0,1
+24.0,Femenino,Santa Marta,3.82,372,2.06,Alto,0,0,0
+17.0,Masculino,Otro,2.89,200,2.59,Medio,1,0,1
+22.0,Masculino,Barranquilla,4.33,320,3.6,Bajo,0,0,1
+29.0,Masculino,Santa Marta,3.95,223,3.09,Medio,1,1,0
+25.0,Femenino,Santa Marta,3.4,330,3.93,Medio,1,0,0
+18.0,Femenino,Barranquilla,3.14,277,3.14,Alto,0,0,0
+22.0,Masculino,Cartagena,3.17,162,3.69,Medio,1,0,0
+27.0,Masculino,Cartagena,3.54,215,2.96,Bajo,1,1,1
+25.0,Femenino,Otro,3.39,290,2.59,Bajo,1,0,1
+24.0,Femenino,Cartagena,3.98,161,4.04,Bajo,1,0,0
+19.0,Masculino,Barranquilla,3.33,355,2.5,Medio,0,1,0
+27.0,Masculino,Santa Marta,3.75,106,3.24,Bajo,0,0,0
+16.0,Femenino,Cartagena,3.49,254,3.54,Medio,0,0,0
+17.0,Masculino,Otro,3.63,191,3.59,Bajo,0,1,1
+16.0,Masculino,Cartagena,3.38,113,2.18,Bajo,0,0,1
+60.0,Masculino,Barranquilla,3.85,328,3.74,Alto,1,0,0
+27.0,Femenino,Otro,3.86,185,2.31,Bajo,1,0,1
+20.0,Femenino,Cartagena,3.73,232,3.57,Bajo,0,0,1
+20.0,Femenino,Otro,3.8,282,3.37,Medio,1,0,0
+26.0,Femenino,Barranquilla,3.03,161,3.57,Bajo,1,0,0
+22.0,Femenino,Santa Marta,3.66,318,2.16,Medio,0,0,0
+24.0,Femenino,Barranquilla,4.12,345,3.41,Medio,0,0,0
+24.0,Femenino,Barranquilla,3.75,329,3.76,Bajo,0,1,1
+18.0,Masculino,Barranquilla,2.98,178,3.14,Medio,1,0,1
+18.0,Masculino,Barranquilla,3.48,248,2.43,Medio,0,0,0
+18.0,Masculino,Santa Marta,3.69,237,3.64,Bajo,0,1,1
+19.0,Masculino,Santa Marta,3.12,164,3.08,Bajo,0,1,0
+23.0,Masculino,Otro,2.82,112,,Bajo,1,0,1
+21.0,Masculino,Cartagena,3.34,312,2.37,Alto,1,1,1
+23.0,Masculino,Santa Marta,3.13,341,2.63,Bajo,1,0,1
+16.0,Femenino,Santa Marta,3.49,312,4.05,Medio,1,0,0
+23.0,Femenino,Cartagena,2.7,280,3.93,Medio,1,1,1
+19.0,Masculino,Santa Marta,3.78,272,3.93,Medio,1,0,0
+26.0,Masculino,Barranquilla,3.18,259,3.16,Bajo,1,0,1
+16.0,Femenino,Barranquilla,4.0,263,3.64,Bajo,1,0,0
+23.0,Masculino,Cartagena,3.36,287,2.2,Medio,0,0,1
+19.0,Masculino,Otro,3.49,290,3.0,Bajo,0,0,1
+21.0,Femenino,Otro,3.41,355,3.32,Bajo,0,1,0
+23.0,Masculino,Cartagena,3.16,282,2.25,Bajo,0,0,1
+19.0,Femenino,Cartagena,4.74,216,3.15,Bajo,0,1,0
+29.0,Masculino,Barranquilla,3.25,381,4.18,Alto,0,0,0
+18.0,Femenino,Otro,4.01,295,3.39,Bajo,1,1,0
+29.0,Femenino,Santa Marta,2.95,133,3.64,Bajo,1,1,1
+24.0,Femenino,Barranquilla,3.69,151,1.28,Bajo,1,1,1
+18.0,Masculino,Cartagena,3.74,211,4.09,Medio,0,0,0
+24.0,Femenino,Otro,3.49,351,2.87,Medio,0,0,0
+28.0,Masculino,Santa Marta,3.21,181,2.46,Bajo,0,0,1
+17.0,Masculino,Santa Marta,3.37,331,2.88,Medio,0,1,1
+29.0,Masculino,Barranquilla,3.3,326,1.96,Medio,0,1,1
+17.0,Masculino,Otro,4.7,332,3.73,Alto,0,0,0
+17.0,Femenino,Otro,3.49,320,2.77,Medio,1,0,1
+21.0,Femenino,Cartagena,3.76,141,2.48,Bajo,1,0,1
+18.0,Masculino,Otro,4.39,120,2.88,Bajo,0,1,0
+28.0,Masculino,Otro,3.06,141,3.78,Bajo,0,0,1
+24.0,Femenino,Barranquilla,3.52,212,3.09,Bajo,0,1,1
+19.0,Masculino,Otro,3.37,204,2.01,Alto,0,1,1
+16.0,Femenino,Santa Marta,3.46,291,3.33,Bajo,1,0,0
+19.0,Masculino,Barranquilla,3.41,116,2.35,Bajo,0,0,1
+16.0,Masculino,Barranquilla,3.13,219,1.49,Medio,0,0,0
+29.0,Femenino,Cartagena,3.6,228,4.05,Medio,0,0,0
+20.0,Masculino,Otro,2.97,229,3.32,Bajo,0,0,0
+19.0,Femenino,Cartagena,3.99,159,2.95,Bajo,0,0,1
+23.0,Masculino,Santa Marta,3.81,147,2.76,Bajo,1,1,1
+23.0,Masculino,Barranquilla,3.25,128,3.98,Medio,0,0,0
+22.0,Masculino,Barranquilla,3.28,196,5.0,Bajo,0,0,1
+18.0,Femenino,Barranquilla,3.64,109,3.31,Bajo,0,1,0
+16.0,Masculino,Santa Marta,3.1,341,2.28,Medio,0,1,0
+16.0,Masculino,Santa Marta,4.41,331,2.89,Bajo,1,0,1
+27.0,Masculino,Cartagena,3.68,376,3.3,Medio,0,0,0
+26.0,Masculino,Cartagena,3.7,383,1.36,Bajo,0,0,1
+18.0,Femenino,Cartagena,3.84,302,3.23,Bajo,0,1,1
+21.0,Femenino,Otro,3.21,346,3.31,Alto,0,1,0
+22.0,Masculino,Barranquilla,4.04,389,3.93,Medio,0,1,0
+21.0,Femenino,Barranquilla,3.56,363,3.86,Bajo,0,0,1
+29.0,Masculino,Cartagena,3.98,313,3.08,Medio,0,1,0
+29.0,Masculino,Barranquilla,3.4,299,4.06,Medio,1,0,0
+21.0,Masculino,Cartagena,4.16,178,4.42,Medio,0,0,0
+21.0,Femenino,Otro,3.7,272,3.02,Bajo,1,0,0
+28.0,Femenino,Otro,4.59,168,3.29,Alto,0,0,0
+60.0,Femenino,Santa Marta,3.32,186,1.76,Bajo,1,0,1
+21.0,Femenino,Otro,3.6,200,1.98,Bajo,1,1,1
+23.0,Femenino,Cartagena,2.98,107,2.41,Bajo,0,1,1
+26.0,Femenino,Otro,3.24,299,2.69,Bajo,1,0,0
+26.0,Femenino,Santa Marta,3.81,186,2.23,Medio,0,0,1
+,Femenino,Barranquilla,4.06,142,2.97,Bajo,1,0,1
+20.0,Femenino,Cartagena,4.98,208,2.71,Bajo,0,0,1
+29.0,Masculino,Barranquilla,3.45,251,3.75,Alto,0,0,0
+16.0,Femenino,Santa Marta,3.03,116,2.67,Bajo,0,1,1
+27.0,Femenino,Santa Marta,3.88,232,1.4,Bajo,1,0,1
+16.0,Femenino,Santa Marta,2.94,247,3.09,Bajo,0,0,1
+20.0,Femenino,Barranquilla,3.78,376,2.99,Bajo,0,0,1
+27.0,Femenino,Barranquilla,3.25,331,2.4,Bajo,1,1,0
+28.0,Femenino,Barranquilla,3.61,327,3.07,Medio,1,1,0
+18.0,Femenino,Barranquilla,4.05,238,2.25,Bajo,0,1,1
+19.0,Femenino,Santa Marta,3.44,310,3.23,Bajo,0,1,0
+18.0,Femenino,Santa Marta,3.97,127,4.84,Medio,0,0,0
+16.0,Femenino,Cartagena,3.94,150,1.74,Medio,0,0,0
+16.0,Femenino,Cartagena,2.57,360,2.64,Bajo,0,1,1
+27.0,Masculino,Barranquilla,3.05,360,2.53,Medio,1,0,0
+27.0,Masculino,Otro,2.72,107,2.7,Bajo,0,0,1
+29.0,Femenino,Otro,4.5,237,10.0,Bajo,0,0,0
+28.0,Femenino,Santa Marta,3.45,137,3.38,Medio,0,0,0
+29.0,Masculino,Santa Marta,4.39,210,3.59,Bajo,0,0,1
+20.0,Femenino,Santa Marta,,319,3.02,Alto,0,0,0
+21.0,Masculino,Cartagena,,322,2.07,Bajo,0,1,0
+18.0,Masculino,Cartagena,3.9,235,2.22,Medio,0,0,0
+27.0,Masculino,Santa Marta,3.59,355,3.52,Bajo,1,0,0
+24.0,Masculino,Santa Marta,3.77,148,3.12,Medio,0,0,0
+20.0,Masculino,Santa Marta,2.87,391,3.88,Medio,1,0,0
+23.0,Femenino,Otro,4.19,177,3.21,Medio,1,0,0
+28.0,Masculino,Cartagena,3.89,204,,Bajo,0,0,1
+16.0,Femenino,Otro,,268,2.63,Medio,1,0,0
+29.0,Femenino,Otro,3.16,316,3.4,Medio,0,0,0
+20.0,Masculino,Santa Marta,3.66,218,3.5,Medio,0,0,0
+18.0,Masculino,Santa Marta,3.35,289,3.6,Medio,1,0,0
+27.0,Femenino,Barranquilla,2.67,354,2.27,Medio,0,0,1
+16.0,Masculino,Barranquilla,3.47,365,2.16,Bajo,0,0,0
+,Masculino,Otro,3.42,248,2.87,Bajo,1,0,1
+28.0,Femenino,Cartagena,4.03,263,4.01,Bajo,0,1,1
+20.0,Femenino,Santa Marta,2.38,239,2.51,Bajo,0,0,1
+22.0,Masculino,Santa Marta,3.62,357,3.32,Alto,1,0,0
+16.0,Femenino,Otro,2.92,368,10.0,Medio,0,0,1
+18.0,Masculino,Barranquilla,3.66,280,,Alto,0,1,0
+17.0,Masculino,Cartagena,3.69,259,4.17,Bajo,0,1,1
+24.0,Masculino,Barranquilla,3.46,387,4.09,Alto,0,1,0
+25.0,Femenino,Barranquilla,3.9,387,2.58,Medio,0,1,1
+21.0,Femenino,Barranquilla,2.88,325,1.53,Medio,1,0,1
+25.0,Femenino,Barranquilla,4.05,110,2.53,Medio,0,1,1
+18.0,Femenino,Santa Marta,3.15,109,3.05,Bajo,0,0,0
+23.0,Femenino,Santa Marta,2.72,370,2.75,Medio,1,0,1
+29.0,Masculino,Barranquilla,3.36,372,4.38,Medio,1,0,0
+23.0,Masculino,Cartagena,2.45,282,3.01,Bajo,0,0,1
+17.0,Masculino,Otro,3.63,252,3.46,Bajo,0,1,0
+21.0,Masculino,Cartagena,3.37,223,3.15,Alto,0,0,0
+22.0,Femenino,Cartagena,4.12,213,2.76,Alto,0,1,0
+17.0,Masculino,Cartagena,3.82,377,1.65,Alto,0,0,1
+26.0,Femenino,Barranquilla,2.8,312,2.94,Medio,0,0,1
+25.0,Masculino,Santa Marta,3.08,271,5.0,Bajo,1,0,0
+60.0,Femenino,Cartagena,3.76,387,2.13,Bajo,1,0,1
+25.0,Femenino,Barranquilla,3.92,273,1.73,Bajo,0,1,1
+16.0,Masculino,Cartagena,4.11,212,4.36,Bajo,0,0,0
+23.0,Masculino,Cartagena,,221,3.52,Bajo,0,0,1
+16.0,Masculino,Barranquilla,3.46,131,3.13,Bajo,0,1,0
+24.0,Masculino,Santa Marta,3.68,321,3.95,Bajo,0,0,0
+26.0,Femenino,Santa Marta,4.15,218,2.42,Alto,1,1,0
+21.0,Masculino,Otro,3.35,138,2.93,Bajo,0,0,1
+22.0,Masculino,Barranquilla,3.69,367,3.67,Alto,0,0,0
+28.0,Femenino,Otro,3.34,332,4.48,Medio,1,0,0
+25.0,Masculino,Otro,3.22,117,2.18,Bajo,0,0,0
+22.0,Masculino,Otro,3.52,248,3.9,Bajo,0,0,0
+25.0,Masculino,Santa Marta,3.16,248,3.27,Bajo,0,1,0
+,Masculino,Barranquilla,3.43,225,3.11,Bajo,0,1,1
+17.0,Masculino,Otro,2.98,337,2.99,Medio,1,1,1
+24.0,Femenino,Barranquilla,3.41,234,2.03,Bajo,0,0,1
+23.0,Masculino,Barranquilla,3.72,250,3.67,Bajo,0,0,0
+28.0,Masculino,Santa Marta,3.21,335,2.45,Bajo,0,0,1
+27.0,Masculino,Otro,3.5,323,2.24,Alto,1,0,0
+25.0,Masculino,Otro,3.57,302,3.62,Medio,0,1,0
+22.0,Masculino,Barranquilla,3.73,355,3.55,Medio,0,0,0
+24.0,Femenino,Cartagena,3.43,185,3.06,Bajo,0,0,0
+19.0,Masculino,Santa Marta,4.04,249,3.76,Medio,0,0,0
+28.0,Femenino,Santa Marta,2.45,334,4.0,Medio,0,1,0
+19.0,Femenino,Santa Marta,4.97,121,3.92,Medio,0,0,0
+16.0,Masculino,Santa Marta,3.06,384,2.63,Alto,0,0,0
+23.0,Masculino,Otro,3.7,368,3.71,Bajo,0,0,0
+29.0,Masculino,Otro,3.03,357,3.15,Alto,1,0,0
+29.0,Masculino,Cartagena,3.82,128,4.21,Alto,0,0,0
+27.0,Femenino,Santa Marta,3.64,312,2.91,Bajo,0,0,0
+18.0,Masculino,Santa Marta,3.17,382,2.75,Bajo,0,1,0
+22.0,Masculino,Barranquilla,4.04,149,2.57,Alto,1,0,0
+27.0,Masculino,Otro,3.42,194,3.13,Bajo,0,1,1
+17.0,Masculino,Santa Marta,3.77,187,3.33,Medio,1,1,0
+17.0,Masculino,Cartagena,3.04,143,3.34,Alto,1,1,0
+22.0,Masculino,Cartagena,3.48,377,3.24,Medio,0,0,0
+21.0,Femenino,Otro,4.5,270,3.47,Bajo,1,0,0
+18.0,Femenino,Cartagena,3.98,288,2.84,Medio,0,1,1
+24.0,Masculino,Cartagena,3.65,283,2.39,Bajo,0,1,0
+25.0,Masculino,Otro,3.28,102,2.33,Medio,1,0,0
+29.0,Masculino,Santa Marta,3.53,290,3.68,Bajo,1,1,1
+28.0,Femenino,Santa Marta,3.6,217,3.33,Medio,0,0,0
+21.0,Masculino,Cartagena,3.72,118,1.7,Medio,0,0,1
